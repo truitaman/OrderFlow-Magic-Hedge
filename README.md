@@ -583,10 +583,19 @@ For the full version-by-version changelog, check [Section 30 of the wiki](https:
 
 Requires a valid **Gunbot license** (Defi or Unlimited).
 
+### Configure the exchange that executes your orders
+
+Use the Gunbot setup guide for the exchange where your orders are placed, not necessarily the exchange that supplies your signals. For example, if you read Binance market data but execute on Hyperliquid, follow the Hyperliquid guide for order execution.
+
+- [Hyperliquid setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/hyperliquid-api-configuration/)
+- [Aster Futures setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/aster-api-configuration/)
+- [dYdX v4 setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/dydx-v4-api-configuration/)
+- [Binance Futures setup](https://www.gunbot.com/support/docs/exchange-setup/api-keys/binance-futures-api-key-creation/)
+
 > 🛒 **Get Wick Magic Hedge** : https://checkout.gunbot.com/crazymop/wmhedge
 
 👉 **Join the Telegram community:**  
 https://t.me/+xQtQ9Y4AOc9lZTNk
 
 No Gunbot license yet?  
-→ [Get Gunbot Ultimate](gunbot.com/es)
+→ [Get Gunbot Unlimited](gunbot.com/es)
