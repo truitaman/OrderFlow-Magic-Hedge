@@ -16,6 +16,17 @@ Wick Magic Hedge can hold both. The **LONG** earns when the price rises, the **S
 
 What matters is the total. A LONG that loses 50 while the SHORT wins 80 is winning 30. The bot knows that, and manages both positions together.
 
+## What is OrderFlow?
+
+Most bots read **candles**: what the price has already done. OrderFlow reads what buyers and sellers are doing **right now**, from two sources at once:
+
+- **The order book:** who is waiting to buy or sell, and how much.
+- **The live trades:** who has really just bought or sold.
+
+A big order in the book can be a bluff that disappears a second later. By comparing it with the real trades, the bot is not so easily fooled. It also learns by itself what a strong signal is for each coin.
+
+As far as we know, the Wick Magic family is the only one for Gunbot that puts all of this together in one strategy. ➡️ [Read how it works](https://github.com/truitaman/OrderFlow-Magic-Hedge/wiki#what-is-orderflow)
+
 ## What makes it different
 
 | Feature | What it means for you |
