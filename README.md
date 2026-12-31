@@ -2,7 +2,7 @@
 
 **One coin, two positions at the same time: one that wins when the price goes up, and one that wins when it goes down.** The bot looks after both, as one single business.
 
-For Gunbot, on **Bitget, Bybit, AsterDex, Binance Futures, Hyperliquid and dYdX v4**.
+For Gunbot, on **Bitget, Bybit, AsterDex, Binance Futures, Hyperliquid and dYdX v4**. Current version: **v1.3.34**.
 
 > 📖 **New here? Open the [step-by-step guide](https://github.com/truitaman/OrderFlow-Magic-Hedge/wiki).** It is written for people who have never used a trading bot. You do not need to know anything about charts or programming.
 
